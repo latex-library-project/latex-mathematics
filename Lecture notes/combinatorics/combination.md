@@ -1,5 +1,5 @@
 ---
-title: Tổ hợp, chỉnh hợp, hoán vị
+title: Tổ hợp
 ---
 
 ## Bài học:
