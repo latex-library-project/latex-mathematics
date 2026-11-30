@@ -1,3 +1,7 @@
+---
+title: Đồng dư thức
+---
+
 ## Bài học: 
 
 Định nghĩa về đồng dư thức: Cho $a, b \in \mathbb{Z}, m \in \mathbb{N}$. a đồng dư với b theo modulo (đọc là mô-đun) m, khi và chỉ khi hiệu của a và b chia hết cho m. 
@@ -56,4 +60,3 @@ Viết biểu thức trên vào trong soạn thảo latex:
     <img src="./Lecture notes/images/John Wilson.jpg">
 </div>
 <center>Nhà toán học người Anh Sir John Wilson </center>
-
