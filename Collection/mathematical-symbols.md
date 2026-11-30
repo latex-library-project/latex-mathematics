@@ -41,6 +41,18 @@ $\mathrm{ord}_{n}(a)$
 
 $\deg$
 
+### . . . (? kí hiệu gì đây): 
+
+Đơn vị Angstrom 
+
+```latex
+\(\mathring{A}\)
+```
+
+$\mathring{A}$ 
+
+---
+
 ## Tài liệu tham khảo: 
 
 \[1]: Tham khảo và chỉnh sửa từ: https://sg.mirrors.cicku.me/ctan/info/symbols/comprehensive/symbols-a4.pdf 

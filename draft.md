@@ -1,0 +1,22 @@
+## Note
+
+Bổ sung các bài học: 
+
++ box-theorem 
++ keyword 
+
+Cách viết keyword thông thường: 
+
+```tex
+\textbf{Keywords:} keyword1, keyword2, keyword3
+```
+
+được viết ở trong . . . (? ở đâu trong cấu trúc tài liệu) ngay sau phần **abstract**. 
+
+Một cách ví dụ khác là tạo định nghĩa cho lệnh đó thông qua lệnh `newcommand`: 
+
+```tex
+\newcommand{\keywords}[1]{\textbf{Keywords:} #1}
+```
+
+Tùy vào các lớp tài liệu mà ta sử dụng để tùy cơ ứng biến viết keyword.

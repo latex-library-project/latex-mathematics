@@ -527,13 +527,99 @@ Nhà toán học người Đức Riemann
 
 </div>
 
-### Ý thứ tư: 
+### Ý thứ tư: Viết ví dụ về dấu ngoặc lớn hiển thị chỉ ở bên phải:
 
 Quay trở lại với 
 
 . . . (viết tiếp ví dụ với dấu ngoặc lớn hiển thị ở bên phải mà ko có ở bên trái) 
 
 Tham khảo: https://gemini.google.com/app/4475fd095760fba9?hl=vi   
+
+### Ý thứ năm: Dang dở . . . 
+
+. . . 
+
+```latex
+\big( \Big( \bigg( \Bigg( 
+```
+
+$\big( \Big( \bigg( \Bigg($ 
+
+```latex
+\big) \Big) \bigg) \Bigg) 
+```
+
+$\big) \Big) \bigg) \Bigg)$
+
+. . .  (? đang viết dang dở ở phần lecture notes)
+
+Khi viết tập hợp các số hữu tỉ $\mathbb{Q}$ được biểu diễn bằng cách chỉ rõ tính chất đặc trưng của mỗi phần tử:  
+
+```latex
+\documentclass{article}
+\usepackage{amssymb}
+\begin{document}
+\[\mathbb{Q} = \left\{\frac{a}{b}|a, b \in \mathbb{Z}, b \ne 0 \right\}\]
+\end{document}
+```
+
+$$\mathbb{Q} = \left\{\frac{a}{b}|a, b \in \mathbb{Z}, b \ne 0 \right\}$$
+
+Người dùng có thể thấy rằng, tuy hai bên dấu ngoặc nhọn đã được . . . (? điều gì tự động căn chỉnh) tự động căn chỉnh bởi hai lệnh lần lượt là `\left` và `\right`, nhưng [kí hiệu]() `|` không được tự động co giãn sao cho phù hợp với kích thước chiều cao của phân số $\dfrac{a}{b}$.  
+
+Để khắc phục được điều này, người dùng chỉ cần thêm lệnh 
+
+```latex
+\middle
+```
+
+vào trước dấu `|` đó. 
+
+```latex
+\documentclass{article}
+\usepackage{amssymb}
+\begin{document}
+\[\mathbb{Q} = \left\{\frac{a}{b} \middle|a, b \in \mathbb{Z}, b \ne 0 \right\}\]
+\end{document}
+```
+
+$$\mathbb{Q} = \left\{\frac{a}{b} \middle|a, b \in \mathbb{Z}, b \ne 0 \right\}$$
+
+Lệnh `\middle` này chỉ được sử dụng trong việc giúp các kí hiệu nhằm mục đích phân cách . . . (?) có thể được tự động co giãn chiêu cao sao cho phù hợp, vừa vặn kích thước với cặp dấu ngoặc bao quanh các phân số (như ở ví dụ trên), tích phân, tổng chuỗi, ma trận, căn thức, ..vv.. 
+
+>[!WARNING]
+>Lệnh `\middle` không thể được hoạt động một cách độc lập.  Để sử dụng được lệnh này, chúng cần được đặt vào trong hai lệnh là `\left` và `\right`. Nếu không, thì hệ thống sẽ báo lỗi **Extra \middle.**  
+
+Giả sử, nếu ta bỏ hai lệnh `\left` và `\right` ở hai bên dấu ngoặc nhọn: 
+ 
+```latex
+\documentclass{article}
+\usepackage{amssymb}
+\begin{document}
+\[\mathbb{Q} = \{\frac{a}{b} \middle|a, b \in \mathbb{Z}, b \ne 0\]
+\end{document}
+```
+
+(? Ảnh báo lỗi)
+
+>[!WARNING]
+> Ngay sau lệnh `\middle` là phải có các kí hiệu có khả năng co giãn với chiều cao tương ứng . . .(? với gì đó). Nếu không, hệ thống sẽ báo lỗi **Missing delimiter (. inserted).**
+
+Nếu người dùng thay kí hiệu `|` bằng kí hiệu nằm ngang như $\rightarrow$ (? chắc phải làm một ví dụ mới)
+
+```latex
+\documentclass{article}
+\usepackage{amssymb}
+\begin{document}
+\[\mathbb{Q} = \left\{\frac{a}{b} \middle \rightarrow a, b \in \mathbb{Z}, b \ne 0 \right\}\]
+\end{document}
+```
+
+$$
+\mathbb{Q} = \left\{\frac{a}{b} \middle \rightarrow a, b \in \mathbb{Z}, b \ne 0 \right\} 
+$$
+
+Việc người viết thay kí hiệu `|` bằng $\rightarrow$ ở ví dụ này không thật sự có ý nghĩa về mặt toán học, tuy vậy điều người viết muốn trình bày là ở chú ý . . . (? viết như c), người dùng có thể thấy các kí hiệu nằm ngang như $\rightarrow$ sẽ bị hệ thống lỗi. (? trình bày lại) 
 
 --- 
 

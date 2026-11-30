@@ -1,6 +1,14 @@
+---
+title: Phân số, hỗn số, liên phân số
+---
+
 ## Bài học:
 
-(? giới thiệu một chút về định nghĩa đối tượng mà ta quan tâm ở phần bài học đó là gì ? được biểu diễn như thê nào ? giới thiệu cách viết chúng trên giấy trắng trước, rồi từ đó áp dụng chúng vào việc viết liên phân số trên soạn thảo LaTeX để giúp người dùng dễ hình dung hơn) 
+(? giới thiệu một chút về định nghĩa đối tượng mà ta quan tâm ở phần bài học đó là gì ? được biểu diễn như thê nào ? giới thiệu cách viết chúng trên giấy trắng trước, rồi từ đó áp dụng chúng vào việc viết liên phân số trên soạn thảo LaTeX để giúp người dùng dễ hình dung hơn)
+
+. . . tham khảo thêm từ bài tạp chí Epsilon: https://epsilonvn.github.io/archives/epsilon_vol01_2015February.pdf
+
+---
 
 ### Phân số 
 
@@ -224,7 +232,7 @@ Các lệnh này phải được đặt vào trong lệnh hoặc môi trường 
 >[!NOTE]
 >Không nên viết liên phân số ở chế độ ***inline math** . . . (? nguyên nhân vì sao )
 
-Ví dụ về liên phân số Rogers – Ramanujan . . . (? thuộc lĩnh vực gì của toán học, nó đang nói về điều gì)[^2]
+Ví dụ về liên phân số Rogers – Ramanujan . . . (? thuộc lĩnh vực gì của toán học, nó đang nói về điều gì)[^1]
 
 ```latex
 \documentclass{article}
@@ -281,3 +289,8 @@ $$
 <center>Nhà toán học người Anh   
 Leonard James Rogers và nhà toán người Ấn Độ Srinivasa Ramanujan</center> 
 
+--- 
+
+## Foonote: 
+
+[^1] Nguồn tham khảo liên phân số Roger-Ramanujan: https://arxiv.org/pdf/2512.19952 
