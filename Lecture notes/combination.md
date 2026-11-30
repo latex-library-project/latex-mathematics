@@ -1,3 +1,7 @@
+---
+title: Tổ hợp, chỉnh hợp, hoán vị
+---
+
 ## Bài học:
 
 ### Tổ hợp chập $k$ của của $n$ 
