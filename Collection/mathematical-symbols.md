@@ -41,6 +41,8 @@ $\mathrm{ord}_{n}(a)$
 
 $\deg$
 
+---
+
 ### . . . (? kí hiệu gì đây): 
 
 Đơn vị Angstrom 
@@ -50,6 +52,67 @@ $\deg$
 ```
 
 $\mathring{A}$ 
+
+---
+
+## Chưa phân loại (tổng hợp đại trước)
+
+Nơi đây chứa tạp nhám các loại toán học, sau đó mới phân loại sau. 
+
+```tex
+\documentclass{letter}
+\usepackage[utf8]{vietnam}
+\usepackage{mathtools}
+\begin{document}
+
+\(a', a'', a'''''''\)
+
+\(\grave{a}\) 
+
+\(\acute{a}\)
+
+\(\check{a}\)
+
+\(\breve{a}\) 
+
+\(\tilde{a}\)
+
+\(\not{a}\)
+
+\(\dot{a}, \ddot{a}\)
+
+\(\underline{a}\), \underline{a} 
+
+\(\widetilde{AAA}\)
+
+\(\stackrel\frown{AAA}\)
+
+\(\overleftarrow{AB}\)
+
+\_ Tích có hướng (?): 
+
+\(\hat{x}\)
+
+\_ Số phức liên hơp: 
+
++ \(\bar{z} = a - bi\)
+
++ \(\overline{z_1} = a_1 - b_1 i\) 
+
+\_ Góc 
+
++ \(\widehat{O_1}\)
+
++ \(\widehat{\mathrm{ABC}}\)
+
+\_ Vector
+
++ \(\vec{x}\) 
+
++ \(\vec{AB}\), \(\overrightarrow{AB}\)
+
+\end{document}
+```
 
 ---
 

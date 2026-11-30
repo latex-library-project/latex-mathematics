@@ -557,6 +557,65 @@ $$
 
 ---
 
+### Bổ sung bài học viết phương trình toán học (viết lại tích hợp với nội dung bài học trên)
+
+Người dùng có thể thay đổi số thứ tự nằm cạnh phương trình toán học, bằng cách sử dụng lệnh: 
+
+```latex
+\tag
+```
+
+được đặt bên trong môi trường `equation`. 
+
+. . . .(? giới thiệu thêm về lệnh `\tag`)
+
+Lệnh này được định nghĩa bên trong package `amsmath`, nên người dùng nhớ hãy kiểm tra xem mình đã khai báo package này hay chưa, nếu không hệ thống sẽ báo lỗi **Undefined control sequence**. 
+
+Ví dụ: . . . (? tìm ví dụ và giải thích ví dụ lại sau)
+
+```latex
+\documentclass{article}
+
+\usepackage{amsmath}
+
+\begin{document}
+
+\begin{equation} \tag{*}
+    1 + 1 = 2
+    \label{eq:*}
+\end{equation}
+
+\end{document}
+```
+
+---
+
+## Quy ước kiểu chữ cho toán học : 
+
+https://www.shearsoneditorial.com/2012/07/typographical-conventions-for-mathematics/
+
+--- 
+
+## Viết phương trình theo mục lục (đặt tiêu đề lại)
+
+Câu hỏi 1: Đối với chỉ riêng **section**. 
+
+Trước tiên, người dùng cần phải khai báo package `amsmath`, sau đó chỉ cần chèn lệnh
+
+```latex
+\numberwithin{}{}
+```
+
+ở trước môi trường `equation`, . . . (? còn môi trường nào nữa ko)
+
+```latex
+. . . 
+```
+
+Câu hỏi 2: Đối với việc có cả subsection bên trong cả section.  
+
+---
+
 ###  Tài liệu tham khảo: 
 
 \[1]: Nguồn tham khảo viết toán học ở Overleaf: https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes#Adding_math_to_LaTeX. 
