@@ -1,6 +1,6 @@
 ## Giới thiệu: 
 
-**Ví dụ**: 
+Cách trình bày các kí hiệu, chữ cái toán học trên:
 
 |Kí hiệu|Cách đọc|LaTeX|Gói|Ghi chú|
 |:------|:-------|:----|:--|:------| 

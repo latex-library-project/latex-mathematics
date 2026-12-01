@@ -72,7 +72,7 @@ Thì đây chính là vấn đề mà mình nêu lên và cần chỉnh sửa l�
 
 Plain TeX, ConTeXt, XeTeX, LuaTeX, fonts, graphics, ..vv.. 
 
-Chúng là gì ? ... Một số câu hỏi khác để tìm hiểu các vấn đề trên.  
+Chúng là gì ? ...
 
 ## Vấn đề 2.31.10.26: 
 
@@ -104,4 +104,31 @@ Chỉ là, tôi nên tổng hợp quá trình đó ở trước, giữa hay sau 
 
 Các ví dụ toán học được trình bày chính về toán học thuộc về lĩnh vực thiên văn học cũng như các ngành con của toán học là đại số và giải tích.
 
-Còn nếu thấy công thức toán học nào nằm ngoài các lĩnh vực đã nêu trên mà bản thân mình cảm thấy hay, thú vị về cách viết sang LaTeX, mình sẽ cân nhắc trình bày. 
+Còn nếu thấy công thức toán học nào nằm ngoài các lĩnh vực đã nêu trên mà bản thân mình cảm thấy hay, thú vị về cách viết sang LaTeX, mình cũng sẽ cân nhắc trình bày. 
+
+--- 
+
+# 2026-12-01: 
+
+## Vấn đề 1.01.12.26: 
+
+Roadmap dự án thư viện latex này: 
+
++ Latex 30p (trình bày các kĩ thuật cơ bản nhằm giúp người học hình dung trực quan được latex nhằm trả lời được mức cơ bản cho câu hỏi vì sao lại là latex, những ứng dụng của soạn thảo latex qua các lớp tài liệu như viết bài báo ngắn, bài luận, tạp chí, sách, tạo bài thuyết trình)
+
++ Tiếp theo là trả lời cho câu hỏi khi nào thì nên sử dụng latex ? Một số ứng dụng của latex bên ngoài soạn thảo chính (vì dụ như viết công thức toán học ở web bằng thư viện Mathjax hoặc KaTeX qua Obsidian, Markdown, Manim (thông qua bên mã nguồn mở MikTeX nữa) ..vv..) điều này rất tốt trong việc ghi chú các bài học kĩ thuật viết toán. 
+
++ Lời khuyên khi học latex: học cơ bản, đủ dùng trc để biết viết toán học vào các ứng dựng trên, hơn nữa nên tập trung phát triển nhiều kĩ năng quan trọng khác nữa, thay vì chỉ tập trung loay hoay tìm các công cụ viết như học cách học (giúp người học có thể tự tiếp tục nghiên cứu, tra cứu, suy nghĩ, tự tham khảo cách trình bày, cách học latex ở mọi nơi và chắt lọc lại tinh túy nhất có thể dành cho bản thân), kĩ năng viết (điều này trả lời cho câu hỏi chúng ta nên sử dụng latex ở đâu trong lộ trình tạo ra sản phẩm cuối cùng là bài viết, cũng giống như các phần mềm viết khác, thậm chí bạn cũng có thể viết nháp bằng gg docs thân quen r biên soạn lại latex gửi cho các bên tổ chức như nhà trường, nhà xuất bản).
+
++ Có cách nào viết bằng ngôn ngữ đánh dấu cơ bản rồi biên dịch sang LaTeX nhanh ko ? (hiện tại mình chỉ mới biết R (tuy vậy cx chỉ nên sử dụng ở mức biên soạn là chính), pandoc (rất ngon nghẻ nhé)) 
+
++ Các trình soạn thảo latex (thống nhất với nhau trình soạn thảo sẽ thực hành các bài học, cũng như nếu phải cộng tác viết).
+
++ Quản lý mã nguồn TeX (nếu chỉ cá nhân thì cứ phang các trình soạn thảo trên mà viết và lưu trữ trực tuyến ở đó luôn, còn hợp tác, chia sẻ thì cần đến Git, Github).
+
++ Ưu và nhược của latex. 
+
+. . . (còn những điều gì nữa viết sau)
+
++ Sau đó là giảng dạy chuyên sâu có chủ đích (ở đây là thông dụng và phổ biến trong việc sử dụng latex) gồm: Cấu trúc soạn thảo, cấu trúc thư mục, cấu trúc các lệnh, soạn thảo văn bản thông thường (xuống dòng, in đậm, in nghiêng, tiêu đề mục, ..vv..), soạn thảo toán học.
+
