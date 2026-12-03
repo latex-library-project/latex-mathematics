@@ -132,3 +132,10 @@ Roadmap dự án thư viện latex này:
 
 + Sau đó là giảng dạy chuyên sâu có chủ đích (ở đây là thông dụng và phổ biến trong việc sử dụng latex) gồm: Cấu trúc soạn thảo, cấu trúc thư mục, cấu trúc các lệnh, soạn thảo văn bản thông thường (xuống dòng, in đậm, in nghiêng, tiêu đề mục, ..vv..), soạn thảo toán học.
 
+---
+
+# 2026-12-03: 
+
+## Vấn đề 1.03.12.26: 
+
+Render mã tex bằng github. 
