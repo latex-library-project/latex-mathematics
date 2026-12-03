@@ -112,6 +112,10 @@ Viết ví dụ với việc viết toán học ở chế độ **display math**
 \end{document}
 ```
 
+Viết ví dụ về việc viết toán học ở cả hai chế độ **in** và **dis** vào trong định lý xấp xỉ của Dirichlet: 
+
+. . . 
+
 Viết ví dụ với việc viết danh sách có thứ tự vào trong định nghĩa lắt cắt Dedekind (được tham khảo từ trang 17 cuốn giáo trình giải tích giải tích thực một biến): 
 
 ```tex
@@ -136,6 +140,8 @@ Viết ví dụ với việc viết danh sách có thứ tự vào trong định
 
 \end{document}
 ```
+
+
 
 --- 
 
