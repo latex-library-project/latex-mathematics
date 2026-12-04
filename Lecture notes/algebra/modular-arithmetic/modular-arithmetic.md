@@ -34,9 +34,9 @@ Kết quả cho ra được:
 
 $x \equiv a \pmod { b }$  
 
-Ví dụ về đồng dư thức được viết ở chế độ toán học display math với định lý Wilson. 
+Ví dụ về đồng dư thức được viết ở chế độ toán học **display math** với định lý Wilson. 
 
-Định lý Wilson. Nếu $p$ là một số nguyên tố thì 
+Định lý Wilson. Nếu $p$ là một số nguyên tố. Khi đó
 
 $$
 (p-1)! \equiv -1 \pmod{p}

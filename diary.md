@@ -153,3 +153,9 @@ Trình soạn thảo latex bằng Visual Studio Code.
 Hướng dẫn người học cách đọc, phân tích mã LaTeX 
 
 Đây là bài học quan trọng và cần thiết khi tham khảo mã nguồn latex từ nhiều kho và cả khi bạn sử dụng chat bot. 
+
+## Vấn đề 2.04.12.26: 
+
+Về dự án: Cách quản lý, đặt tên folder, file dự án. 
+
+Hiện tại cách mình quản lý và đặt tên dự án đang bị lủng củng, khiến bản thân mình cảm thấy gặp khó khăn trong việc quản lý dự án. 
