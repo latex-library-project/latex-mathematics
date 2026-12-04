@@ -159,3 +159,24 @@ Hướng dẫn người học cách đọc, phân tích mã LaTeX
 Về dự án: Cách quản lý, đặt tên folder, file dự án. 
 
 Hiện tại cách mình quản lý và đặt tên dự án đang bị lủng củng, khiến bản thân mình cảm thấy gặp khó khăn trong việc quản lý dự án. 
+
+
+## Vấn đề 3.04.12.26: 
+
+Về đối tượng chỉnh sửa: Biết mình biết ta và lẫn thk kia.
+
+Sẽ thật dễ dàng nếu chúng ta hợp tác, viết và quản lý dự án cùng đồng bộ trình soạn thảo. Nhưng sẽ là thật khó khăn, nếu như bạn thì biết viết latex còn người kia chỉ biết sử dụng Word. Đây là điều ta nên tìm cách giải quyết sao hòa thuận công việc với nhau.
+
+## Vấn đề 4.04.12.26:
+
+Những lợi thế và bất lợi để viết trực tiếp trong LaTeX.
+
+Tham khảo từ: https://tex.stackexchange.com/revisions/20e403a0-6686-422f-ab46-a63de6d12c83/view-source 
+
+## Vấn đề 5.04.12.26: 
+
+Những thói quen xấu khi viết latex cần tránh. 
+
+Tài liệu tham khảo: 
+
+\[1]: https://thinkscience.co.jp/en/articles/LaTeX-habits-to-avoid
