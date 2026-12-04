@@ -139,3 +139,17 @@ Roadmap dự án thư viện latex này:
 ## Vấn đề 1.03.12.26: 
 
 Render mã tex bằng github. 
+
+## Vấn đề 2.03.12.26: 
+
+Trình soạn thảo latex bằng Visual Studio Code. 
+
+--- 
+
+# 2026-12-04: 
+
+## Vấn đề 1.04.12.26: 
+
+Hướng dẫn người học cách đọc, phân tích mã LaTeX 
+
+Đây là bài học quan trọng và cần thiết khi tham khảo mã nguồn latex từ nhiều kho và cả khi bạn sử dụng chat bot. 
