@@ -180,3 +180,19 @@ Những thói quen xấu khi viết latex cần tránh.
 Tài liệu tham khảo: 
 
 \[1]: https://thinkscience.co.jp/en/articles/LaTeX-habits-to-avoid
+
+---
+
+# 2026-12-05: 
+
+## Vấn đề 1.05.12.26: 
+
+Thiết kế lại bộ khung dự án. 
+
+Cụ thể trong một bài học ta cần thống nhất cách viết, trình bày, những phần quan trọng khác như tài liệu tham khảo, ..vv..
+
+Dự án vừa hướng đến nhiều đối tượng nên sẽ thống nhất cách phân loại và trình bày theo hướng đối tượng đó. 
+
+Ví dụ, như trong mùa hè năm sau, nếu dạy latex cho thk con thanh truck, thì về cơ bản thk con học về bên vật lý, nên sẽ trình bày nội dung chẳng hạn như phần toán học sao cho dễ dàng khơi gợi có liên quan đến vật lý, tạo hưng phấn (?) cho thk con nó học.
+
+Với xây dựng lộ trình sao cho phù hợp từng cấp độ học để dễ dàng theo dõi, trực quan lộ trình phát triển, tìm tòi thêm về latex. 
