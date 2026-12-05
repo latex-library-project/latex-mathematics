@@ -195,4 +195,6 @@ Dự án vừa hướng đến nhiều đối tượng nên sẽ thống nhất 
 
 Ví dụ, như trong mùa hè năm sau, nếu dạy latex cho thk con thanh truck, thì về cơ bản thk con học về bên vật lý, nên sẽ trình bày nội dung chẳng hạn như phần toán học sao cho dễ dàng khơi gợi có liên quan đến vật lý, tạo hưng phấn (?) cho thk con nó học.
 
-Với xây dựng lộ trình sao cho phù hợp từng cấp độ học để dễ dàng theo dõi, trực quan lộ trình phát triển, tìm tòi thêm về latex. 
+Với xây dựng lộ trình sao cho phù hợp từng cấp độ học để dễ dàng theo dõi, trực quan lộ trình phát triển, tìm tòi thêm về latex.  
+
+---
