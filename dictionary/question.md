@@ -33,6 +33,20 @@ Các toán tử trong toán học:
 
 ---
 
+### Câu hỏi 6: inline math , display math 
+
+Inline math (tạm dịch toán học nội tuyến) là chế độ viết toán học vào trong cùng đoạn văn bản. 
+
+Display math (tạm dịch toán học . . .) là chế độ viết toán học ở một dòng riêng biệt so với đoạn văn bản.
+
+---
+
+### Câu hỏi 7: Phân biệt sự giống và khác nhau giữa "assignment" và "homework" 
+
+. . . 
+
+---
+
 ## Nguồn tham khảo: 
 
 [^1]: Nguồn tham khảo từ Wiki: https://en.wikipedia.org/wiki/American_Mathematical_Society 

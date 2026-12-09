@@ -1,3 +1,5 @@
+## Bài học:
+
 (? vì sao đôi khi ta cần màu trong công thức toán học) 
 
 Để viết các kí hiệu toán học có màu, người dùng có thể sử dụng lệnh `\textcolor` ở bài học [màu chữ]() hoặc cũng có thể thay thế lệnh đó bằng một lệnh mới sau

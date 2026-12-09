@@ -1,6 +1,8 @@
 ## Bài học:
 
-Viết toán học luôn là chủ đề yêu thích của tác giả, vậy nên có lẽ sẽ hợp lý nếu như tác giả vừa giới thiệu phần chủ đề toán học, cũng như là cách viết các kí hiệu toán học đó trên LaTeX thì sẽ một công đôi việc, mang đến cảm giác thú vị đến người đọc.
+### Mở đầu: 
+
+Viết toán học luôn là chủ đề yêu thích của tác giả, vậy nên có lẽ sẽ hợp lý nếu như tác giả vừa giới thiệu phần chủ đề toán học, cũng như là cách viết các kí hiệu toán học đó trên LaTeX thì sẽ một công đôi việc, mang đến cảm giác thú vị đến người đọc. Tuy không người đọc không cần nhất thiết phải biết chúng ngay từ đầu. 
 
 Trước tiên, người viết cần làm rõ cấu trúc viết . . . 
 
@@ -16,7 +18,7 @@ Keep calm and love math
 
 Một trong những động lực lớn nhất thúc đẩy [Donald Knuth]() khi bắt đầu phát triển hệ thống TeX ban đầu là tạo ra một công cụ cho phép xây dựng các công thức toán học một cách đơn giản, đồng thời trông chuyên nghiệp khi in ấn. Việc ông thành công có lẽ là lý do tại sao TeX (và sau này là LaTeX) trở nên phổ biến trong cộng đồng khoa học. Việc trình bày toán học là một trong những thế mạnh lớn nhất của LaTeX. Đây cũng là một chủ đề rộng lớn do sự tồn tại của rất nhiều ký hiệu toán học.[^1]
 
-. . . . (? viết tiếp) Để bắt đầu với chủ đề thú vị, đầy hấp dẫn nhưng cũng rất rộng lớn, khó nhằn đây, ta sẽ bắt đầu với một phép toán quen thuộc sau đây: 
+Để bắt đầu với chủ đề thú vị, đầy hấp dẫn nhưng cũng rất rộng lớn, khó nhằn đây, ta sẽ bắt đầu với một phép toán quen thuộc sau đây: 
 
 $$
 1+1=2
@@ -24,7 +26,7 @@ $$
 
 Đối với phép tính thông thường trên, người dùng có thể dễ dàng nhập trực tiếp hai [số tự nhiên]() (1, 2), toán tử số học (arithmetic operators) (+, -) và toán tử quan hệ (relational operators) (=) vào trong phần soạn thảo văn LaTeX. 
 
-```latex
+```tex
 \documentclass{article}
 \usepackage[utf8]{vietnam}
 \begin{document}
@@ -40,37 +42,51 @@ Tuy vây, thật bất ngờ khi mãi đến thế kỉ thứ . . . các nhà to
 
 Điều này cũng tương tự, đối với việc người dùng viết kí hiệu của các đơn vị đo lượng cơ bản như khối lượng 
 
-```latex
+```tex
 70kg
 ```
 
 vận tốc 
 
-```latex
+```tex
 5 cm/s
 ```
 
 khoảng cách
 
-```latex
+```tex
 10 m 
 ```
 
 tần số
 
-```latex
+```tex
 50hz
 ```
 
 các biến x, y, z, ..vv.., ẩn số a, b, ...vv... được gọi chung là các [chữ cái thông thường]() 
 
-```latex
+```tex
 y = ax + b 
 ```
 
 ..vv..
 
 Tập hợp các kí hiệu thông thường trên có thể được gõ trực tiếp trên bàn phím, người dùng có thể xem lại bài . . . (? bài học nào trong chủ đề latex này) 
+
+Tuy vậy có hai vấn đề chính cần được nêu ở đây để người học có thể hình dung được vấn đề được đặt ra là khi nào nên viết chúng như là văn bản toán học, khi nào thỉ lại là văn bản viết thông dụng thường ngày ? 
+
+--- 
+
+### Ý thứ . . . : Phân biệt toán học và văn bản 
+
+Quy ước kiểu chữ cho toán học : 
+
+https://www.shearsoneditorial.com/2012/07/typographical-conventions-for-mathematics/
+
+---
+
+### Ý thứ . . . : Viết các kí hiệu phức tạp hơn trong latex
 
 Tuy vậy, để người dùng có thể viết phần toán học có các [kí hiệu, chữ cái toán học đặc biệt]() ở mức độ phức tạp hơn. Ví dụ nếu người dùng muốn viết [chữ cái Hy Lạp]() $\sigma$ (đọc là sigma), [hằng số Dirac]() $\hbar$ (đọc là h-bar), toán tử số học ($\cdot$), [toán tử quan hệ]() $\ge$ (đọc là lớn hơn hoặc bằng), viết [phân số]() $\dfrac{\hbar}{2}$, [chỉ số dưới]() $x, p$ trong phương trình toán học từ nguyên lý bất định Heisenberg (? tên tiếng Anh là gì). . . (? nguyên lý này nói về vấn đề gì trong vật lý) sau đây: 
 
@@ -221,7 +237,7 @@ Phương trình định lý Pythagoras:  $x^2 + y^2 =z^2$
 
 Đối với việc viết **inline math** bằng môi trường `math`, nếu nhấn phím Enter xuống dòng, tạo khoảng trống giữa văn băn thông thường "Phương trình định lý Pythagoras" và văn bản toán học phương trình Pythagoras, thì phần toán học nằm trong môi trường `math` đó sẽ nằm bên trong một đoạn văn bản mới. 
 
-```latex
+```tex
 \documentclass{article}
 
 % --- Cấu hình ngôn ngữ tiếng Việt ---
@@ -249,7 +265,7 @@ Việc lựa chọn một trong ba cách trên để viết **inline math** tùy
 
 Để dễ hình dung, người dùng có thể thấy ở đoạn mã dưới đây (? nhớ đánh số đoạn mã), nếu kí hiệu `^` để viết [chỉ số trên]() được dùng làm kí hiệu mũ 2 của phương trình Pythagoras, nếu không được viết vào trong lệnh, môi trường chế độ **inline math** ở trong phần soạn thảo LaTeX 
 
-```latex
+```tex
 \documentclass{article}
 
 % --- Cấu hình ngôn ngữ tiếng Việt ---
@@ -356,7 +372,7 @@ $$
 \end{equation}
 ```
 
-Nếu như chúng ta thay lệnh, môi trường `displaymath` ở ví dụ (? . . . đánh số thứ tự), bằng môi trường mới là `equation`, thì người dùng có thể thấy rằng phương trình logarithm trên lúc này 
+Nếu như chúng ta thay lệnh, môi trường `displaymath` ở ví dụ (? đánh số thứ tự), bằng môi trường mới là `equation`, thì người dùng có thể thấy rằng phương trình logarithm trên lúc này 
 
 ```latex
 \documentclass{article}
@@ -370,13 +386,14 @@ Phương trình logarithm của một tích là tổng của logarit của các 
 \end{document}
 ```
 
-sẽ được hệ thống tự động đánh thêm một số thứ tự mặc định bắt đầu từ (1) đến số thứ tự tăng dần theo số lượng phương trình toán học có được viết vào trong môi trường `equation` ở bên trong phần soạn thảo LaTeX. Và số thứ tự đó cũng mặc định được nằm ở bên phải của phần toán học đó có trong trang tài liệu. 
+sẽ được hệ thống tự động đánh thêm một số thứ tự mặc định bắt đầu từ 1 đến số thứ tự tăng dần theo số lượng phương trình toán học được viết vào trong môi trường `equation` ở bên trong phần soạn thảo LaTeX. Và số thứ tự đó cũng mặc định được nằm ở bên phải của phần toán học đó có trong trang tài liệu. 
 
+#### Ý thứ . . . : 
 
-Trong một số tài liệu toán học, đôi khi người dùng cũng thế thấy rằng số thứ tự được đánh bên cạnh phần toán học đó nằm ở bên trái thay vì bên phải mặc định như ở hình dưới đây 
+Trong một số tài liệu toán học, đôi khi người dùng cũng thế thấy rằng số thứ tự được đánh bên cạnh phần toán học đó nằm ở bên trái thay vì bên phải mặc định như ở hình dưới đây: 
 
 <div align="center"> 
-    <img src="https://hackmd.io/_uploads/rJy0qHD5Gx.jpg" alt="Kakeya">
+    <img src="#" alt="Kakeya">
 </div>
 
 <center>Ảnh được cắt từ trang 1 bài báo toán học <a src="https://drive.google.com/file/d/1dlpgd5Q5AAOsaCFQK5MGRisJNUPmgxFu/view?usp=sharing" target="_blank">"A STREAMLINED PROOF OF THE KAKEYA SET CONJECTURE IN \(\mathbb{R^3}\)</a> của ba nhà toán học <a src="https://math.mit.edu/~lguth/" target="_blank">Larry Guth</a>, <a src="https://sites.google.com/view/hongwang/home" target="_blank">Vương Hồng</a>, <a src="https://jzahl.github.io/" target="_blank">Joshua Zahl</a></center>
@@ -388,13 +405,13 @@ Trong một số tài liệu toán học, đôi khi người dùng cũng thế t
 
 Để chuyển vị trí số thứ tự đó nằm từ bên phải sang bên trái như hình . . . (Số hình), người dùng chỉ cần thêm `options` là 
 
-```latex
+```tex
 leqno
 ```
 
 ở phần khai báo lớp tài liệu (`documentclass`). Và sau đó vẫn viết phương trình toán học vào bên trong môi trường `equation`. 
 
-```latex
+```tex
 \documentclass[leqno]{article} % 
 
 % --- Cấu hình ngôn ngữ tiếng Việt ---
@@ -411,11 +428,19 @@ Phương trình logarithm của một tích là tổng của logarit của các 
 \end{document}
 ```
 
-Nếu như người dùng không muốn xuất hiện số thứ tự bên cạnh phương trình toán học, thì người dùng có thể quay lại ba cách đầu tiên mà người viết đã hướng dẫn ban đầu khi viết toán học ở chế độ [`display math`](), hoặc người dùng cũng có thể sử dụng một cách mới sau. 
+. . . (? lí do vì sao họ lại làm thế)
+
+Người dùng cần thống nhất việc căn chỉnh số thứ tự phương trình trong trang tài liệu là nằm bên phải (mặc định) hay bên trái. Không được chạy nhảy cả hai bên cùng một lúc, vì . . . (? vì sao thế nhỉ)
+
+---
+
+#### Ý thứ . . .  : Không đánh số thứ tự bên cạnh phương trình 
+
+Nếu như người dùng không muốn xuất hiện số thứ tự bên cạnh phương trình toán học, thì người dùng có thể quay lại ba cách đầu tiên mà người viết đã hướng dẫn ban đầu khi viết toán học ở chế độ [`display math`](), hoặc người dùng cũng có thể sử dụng một cách mới sau đây. 
 
 Trước tiên người dùng nhớ cần phải khai báo package
 
-```latex
+```tex
 \usepackage{amsmath}
 ```
 
@@ -427,7 +452,7 @@ Trước tiên người dùng nhớ cần phải khai báo package
 
 Tiếp đến, người dùng chỉ cần thêm dấu `*` vào bên trong dấu ngoặc nhọn `{}` của môi trường `equation` là phương trình logarithm ở ví dụ . . .lúc này  sẽ không còn xuất hiện số thứ tự bên cạnh ở trong trang tài liệu nữa:  
 
-```latex
+```tex
 \documentclass{article}
 \usepackage{amsmath}
 \begin{document}
@@ -445,16 +470,18 @@ $$
 \end{equation*}
 $$
 
-Việc thêm dấu `*` vào bên trong dấu ngoặc nhọn của môi trường, cũng được áp dụng tương tự đối với các môi trường khác như môi trường `aligned` (xem ở bài học (? . . . tên bài học đó là gì)), . . . vv . . . (viết tiếp)
+Việc thêm dấu `*` vào bên trong dấu ngoặc nhọn của môi trường, cũng được áp dụng rất nhiều đối với các môi trường khác như môi trường `aligned` (xem ở bài học (? . . . tên bài học đó là gì)), . . . vv . . . (viết tiếp)
 
 **(?)** Câu hỏi lúc này chúng ta cần đặt ra ở đây là điểm khác biệt của môi trường `equation*` và `displaymath` là gì ? Nên sử dụng chúng trong trường hợp nào ? (xem qua issues đây https://github.com/Namlete102/LaTeX-Library-project/issues/1) 
+
+#### Ý thứ . . . : Lỗi khi viết phương trình toán học ở chế độ **display math**
 
 > [!WARNING]
 > Khi người dùng viết toán học dù ở chế độ `inline math` hay `display math`, người dùng không được phép để các biểu thức, toán tử, kí hiệu, chữ cái đặc biệt toán học có các khoảng trống ở mỗi dòng. Nếu không, thì hệ thống cũng sẽ báo lỗi `Missing $ inserted`
 
 Nếu chúng ta để khoảng trống giữa các dòng biểu thức $\log_b{xy}$  và $= \log_b{x} + \log_b{y}$ như đoạn mã (? . . . số thứ tự đoạn mã) sau đây 
 
-```latex
+```tex
 \documentclass{article}
 
 \begin{document}
@@ -477,7 +504,7 @@ Vì lúc này, hệ thống đang hiểu người dùng để khoảng trống n
 
 . . . (? trình bày gì nhỉ để kết nối đoạn trên và dưới đoạn mã dưới đây)
 
-```latex
+```tex
 \documentclass{article}
 \begin{document}
 
@@ -502,7 +529,7 @@ Cách sửa ở đoạn mã . . . (? đánh số đoạn mã) chỉ giúp ngư�
 
 Để khắc phục được lỗi ở đoạn mã (? . . . đánh số đoạn mã), người dùng có thể viết gọn lại phương trình như lúc ban đầu . . . (? trình bày chưa rõ cần viết lại)
 
-```latex
+```tex
 \documentclass{article}
 \begin{document}
 \[\log_b{xy} =  \log_b{x} + \log_b{y}\]
@@ -511,7 +538,7 @@ Cách sửa ở đoạn mã . . . (? đánh số đoạn mã) chỉ giúp ngư�
  
 hoặc thêm [chú thích]() vào khoảng trống giữa hai biểu thức đó 
 
-```latex
+```tex
 \documentclass{article}
 \begin{document}
 \[
@@ -524,7 +551,7 @@ hoặc thêm [chú thích]() vào khoảng trống giữa hai biểu thức đó
 
 hoặc đơn giản hơn là người dùng chỉ cần xóa đi khoảng trắng dòng thứ 5 đoạn mã là xong
 
-```latex
+```tex
 \documentclass{article}
 \begin{document}
 \[
@@ -557,11 +584,11 @@ $$
 
 ---
 
-### Bổ sung bài học viết phương trình toán học (viết lại tích hợp với nội dung bài học trên)
+### Bổ sung bài học viết phương trình toán học (viết lại để tích hợp với nội dung bài học trên)
 
 Người dùng có thể thay đổi số thứ tự nằm cạnh phương trình toán học, bằng cách sử dụng lệnh: 
 
-```latex
+```tex
 \tag
 ```
 
@@ -573,7 +600,7 @@ Lệnh này được định nghĩa bên trong package `amsmath`, nên người 
 
 Ví dụ: . . . (? tìm ví dụ và giải thích ví dụ lại sau)
 
-```latex
+```tex
 \documentclass{article}
 
 \usepackage{amsmath}
@@ -588,35 +615,17 @@ Ví dụ: . . . (? tìm ví dụ và giải thích ví dụ lại sau)
 \end{document}
 ```
 
----
+### Kết: 
 
-## Quy ước kiểu chữ cho toán học : 
+Từ bài học cơ bản đây, ta sẽ mở rộng rất nhiều các bài học toán học khác. 
 
-https://www.shearsoneditorial.com/2012/07/typographical-conventions-for-mathematics/
-
---- 
-
-## Viết phương trình theo mục lục (đặt tiêu đề lại)
-
-Câu hỏi 1: Đối với chỉ riêng **section**. 
-
-Trước tiên, người dùng cần phải khai báo package `amsmath`, sau đó chỉ cần chèn lệnh
-
-```latex
-\numberwithin{}{}
-```
-
-ở trước môi trường `equation`, . . . (? còn môi trường nào nữa ko)
-
-```latex
-. . . 
-```
-
-Câu hỏi 2: Đối với việc có cả subsection bên trong cả section.  
+(nháp 
++ Căn chỉnh ptr 
++ Viết các kí hiệu, dấu, ..vv..)
 
 ---
 
-###  Tài liệu tham khảo: 
+##  Tài liệu tham khảo: 
 
 \[1]: Nguồn tham khảo viết toán học ở Overleaf: https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes#Adding_math_to_LaTeX. 
 
@@ -627,9 +636,11 @@ Câu hỏi 2: Đối với việc có cả subsection bên trong cả section.
 
 ## Câu hỏi: 
 
+. . .
+
 ---
 
-<!-- footnote -->
+## Footnote 
 
 [^1]: [https://en.wikibooks.org/wiki/LaTeX/Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
 
