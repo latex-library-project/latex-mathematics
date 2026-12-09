@@ -1,0 +1,39 @@
+\documentclass{article}
+
+% Khai báo font tiếng Việt cho LaTeX
+\usepackage[utf8]{vietnam}
+%  Khai báo màu đường link
+% \usepackage[colorlinks=true, allcolors=blue]{hyperref}
+\usepackage{hyperref}
+\hypersetup {
+    colorlinks = true,
+    linkcolor = blue,
+    filecolor = magenta,
+    urlcolor = cyan,
+    pdftitle = {gauss-wantzel}, % Tiêu đề của tập tin PDF đầu ra
+    pdfpagemode = FullScreen,
+}
+% . . . 
+\usepackage{amsmath}
+\usepackage{amsthm}
+
+% Đặt tên tiêu đề hiển thị cho định lý và định nghĩa
+\newtheorem*{theorem}{Định lý Gauss - Wantzel}
+\theoremstyle{plain}
+
+\begin{document}
+
+% --- Phát biểu Định lý Gauss - Wantzel ---
+\begin{theorem}
+\hypertarget{thm:gauss-wantzel}
+Việc chia đường tròn thành $n$ phần bằng nhau bằng thước kẻ và compa là khả thi khi và chỉ khi
+\[
+n = 2^k \cdot p_1 \cdot p_2 \dots p_t
+\]
+trong đó $k$ là một số nguyên dương và $p_1, p_2, \dots, p_t$ là các số nguyên tố Fermat phân biệt.
+\end{theorem}
+
+Theo \hyperlink{thm:gauss-wantzel}{định lý Gauss--Wantzel}, ta có đa giác đều 65537 cạnh, có thể được dựng
+bằng thước và compa.
+
+\end{document}

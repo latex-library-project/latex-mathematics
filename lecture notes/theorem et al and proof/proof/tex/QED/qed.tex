@@ -1,0 +1,40 @@
+\documentclass{article}
+
+% Khai báo font tiếng Việt cho LaTeX
+\usepackage[utf8]{vietnam}
+% . . .
+\usepackage{amsmath}
+% . . . 
+\usepackage{amsthm} 
+% . . .
+\usepackage{amssymb}
+
+%  . . .
+\theoremstyle{plain}
+\newtheorem{thm}{Định lý}
+
+\begin{document}
+
+% Định lý F_5 là hợp số 
+
+\begin{thm}
+   Số Fermat $F_5$ là hợp số
+\end{thm} 
+
+% Chứng minh định lý F_5 là hợp số
+
+\renewcommand\qedsymbol{$\square$} % . . . 
+
+\begin{proof}
+Ta thấy rằng 
+\[
+    \begin{split}
+        F_5 &= 2^{32} + 1 \\
+            &= 2^4 \cdot 2^{28} + 1 \\ 
+            &= . . .
+    \end{split}
+\]
+Kết quả này chứng tỏ \(F_5 \, \vdots \, 641\). Vậy \(F_5\) là hợp số. 
+\end{proof}
+
+\end{document}

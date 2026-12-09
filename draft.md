@@ -1,5 +1,7 @@
 ## Note
 
+### 2026-12-09: 
+
 Bổ sung các bài học: 
 
 + box-theorem 
@@ -20,3 +22,5 @@ Một cách ví dụ khác là tạo định nghĩa cho lệnh đó thông qua l
 ```
 
 Tùy vào các lớp tài liệu mà ta sử dụng để tùy cơ ứng biến viết keyword.
+
+Thực hành viết công thức toán học trên latex: https://texnique.xyz/
