@@ -34,7 +34,6 @@ Nơi đây sẽ tập trung sưu tập, phân loại và trình bày về nhữn
 	<img src="./Diary/Theorem environments.jpg" alt="Theorem environments"> 
 </div>
 
-
 --- 
 
 ### Vấn đề 3: inline math , display math 
@@ -42,6 +41,10 @@ Nơi đây sẽ tập trung sưu tập, phân loại và trình bày về nhữn
 Inline math (tạm dịch toán học nội tuyến) là chế độ viết toán học vào trong cùng đoạn văn bản. 
 
 Display math (tạm dịch toán học . . .) là chế độ viết toán học ở một dòng riêng biệt so với đoạn văn bản.
+
+---
+
+### Vấn đề 4: ams viết tắt trong package `amsmath` là gì ?
 
 --- 
 

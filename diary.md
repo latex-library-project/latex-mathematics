@@ -122,7 +122,7 @@ Roadmap dự án thư viện latex này:
 
 + Có cách nào viết bằng ngôn ngữ đánh dấu cơ bản rồi biên dịch sang LaTeX nhanh ko ? (hiện tại mình chỉ mới biết R (tuy vậy cx chỉ nên sử dụng ở mức biên soạn là chính), pandoc (rất ngon nghẻ nhé)) 
 
-+ Các trình soạn thảo latex (thống nhất với nhau trình soạn thảo sẽ thực hành các bài học, cũng như nếu phải cộng tác viết).
++ Các trình soạn thảo latex (thống nhất với nhau trình soạn thảo sẽ thực hành các bài học, cũng như nếu phải cộng tác viết). Hiện tại mình sẽ hướng đến sử dụng Overleaf toolkit như là ví dụ khởi đầu cho trình soạn thảo để viét latex.
 
 + Quản lý mã nguồn TeX (nếu chỉ cá nhân thì cứ phang các trình soạn thảo trên mà viết và lưu trữ trực tuyến ở đó luôn, còn hợp tác, chia sẻ thì cần đến Git, Github).
 
@@ -198,3 +198,14 @@ Ví dụ, như trong mùa hè năm sau, nếu dạy latex cho thk con thanh truc
 Với xây dựng lộ trình sao cho phù hợp từng cấp độ học để dễ dàng theo dõi, trực quan lộ trình phát triển, tìm tòi thêm về latex.  
 
 ---
+
+# 2026-12-09: 
+
+## Vấn đề 1.09.12.26: 
+
+Các lớp mà mình quan tâm hiện tại (đa nhắc rất nhiều, tuy vậy bây giờ cần thống nhất với nhau lại):
+
++ article (học cơ bản, homework, CV (để sau)). 
++ report (lectures, báo cáo)
++ beamer (thuyết trình)  
++ exam (để tạo đề thi) 
