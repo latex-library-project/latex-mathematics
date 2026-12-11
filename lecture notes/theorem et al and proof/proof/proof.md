@@ -1,5 +1,6 @@
 ---
 title: Bằng chứng (proof)
+description: Trình bày về cách viết phần chứng minh vào trong soạn thảo latex
 ---
 
 ## Bài học: 
@@ -18,42 +19,30 @@ Bằng chứng (tiếng anh là proof) là . . . (? giải thích nghĩa từ b�
 
 đã được có trong sẵn package `amsthm` mà ta đã khai báo ở . . . (? phần bài học nhân xét mà không đánh số ở trên) 
 
-Ví dụ về môi trường `proof` với việc chứng minh định lý số Fermat $F_5$ là hợp số 
+Ví dụ về môi trường `proof` với việc chứng minh định lý về bất đẳng thức Bernoulli:  
 
 ```tex
 \documentclass{article}
 
-% Khai báo font tiếng Việt cho LaTeX
 \usepackage[utf8]{vietnam}
-% . . .
-\usepackage{amsmath}
-% . . . 
-\usepackage{amsthm} 
 
-%  . . .
+\usepackage{amsmath,amsthm, amsfonts}
+
+\newtheorem{theorem}[subsection]{Định lý}
 \theoremstyle{plain}
-\newtheorem{thm}{Định lý}
 
 \begin{document}
 
-% Định lý F_5 là hợp số 
-
-\begin{thm}
-   Số Fermat $F_5$ là hợp số
-\end{thm} 
-
-% Chứng minh định lý F_5 là hợp số
+\begin{theorem}[Bất đẳng thức Bernoulli]
+    Với mọi $x \in \mathbb{R}$ lớn hơn hoặc bằng $-1$ và với mọi $n \in \mathbb{Z}$ lớn hơn hoặc bằng 1 ta có:
+     \[
+         (1+x)^n \geq 1 + xn
+     \]
+\end{theorem}
 
 \begin{proof}
-Ta thấy rằng 
-\[
-    \begin{split}
-        F_5 &= 2^{32} + 1 \\
-            &= 2^4 \cdot 2^{28} + 1 \\ 
-            &= . . .
-    \end{split}
-\]
-Kết quả này chứng tỏ \(F_5 \vdots 641\). Vậy \(F_5\) là hợp số. 
+    Ta sẽ chứng minh định lý trên bằng nguyên lý quy nạp. \\
+    . . .
 \end{proof}
 
 \end{document}
@@ -73,11 +62,17 @@ Khi hoàn thành xong phần chứng minh cho định lý, mệnh đề, bổ đ
 
 . . .  (? Ảnh) 
 
-hoặc bởi một ô vuông trắng hoặc đen: 
+hoặc bởi một ô vuông trắng: 
 
-. . . (? Ảnh) 
+. . . (? Ảnh)  
+
+hoặc đen: 
+
+. . . (? ảnh)
 
 Điều này bắt nguồn từ . . . (? một chút lịch sử về việc tại sao phải có điều này) và được viết tắt ngắn gọn lại là QED[^1] . 
+
+Mặc định sẵn khi sử dụng môi trường `proof` trên, hệ thống tự động cập nhật ở dòng cuối chứng minh là một ô vuông trắng. 
 
 Để sử dụng từ QED khi kết thúc chứng minh trong soạn thảo LaTeX, người dùng sử dụng lệnh: 
 
@@ -87,13 +82,7 @@ hoặc bởi một ô vuông trắng hoặc đen:
 
 được đặt ở (? ở đâu)
 
-Từ QED trên thông thường được thay thế ngắn gọn lại bằng một [kí hiệu đặc biệt]() ô vuông trắng 
-
-```latex
-\renewcommand{\qedsymbol}{$\square$} 
-```
-
-hoặc đôi khi là một ô vuông đen 
+Từ QED trên thông thường có thể được thay thế ngắn gọn lại bằng một [kí hiệu đặc biệt]() ô vuông đen 
 
 ```latex
 \renewcommand\qedsymbol{$\blacksquare$}
@@ -101,7 +90,7 @@ hoặc đôi khi là một ô vuông đen
 
 Các lệnh trên đều phải được đặt trước môi trường `proof` . . . 
 
-. . .  nếu như người dùng muốn thay ô vuông trắng (mặc định) ở . . . thành ô vuông trắng: 
+. . .  nếu như người dùng muốn thay ô vuông trắng (mặc định) ở . . . thành ô vuông đen: 
 
 ```latex
 \documentclass{article}
@@ -145,3 +134,8 @@ Kết quả này chứng tỏ \(F_5 \, \vdots \, 641\). Vậy \(F_5\) là hợp 
 
 \end{document}
 ```
+
+<div align="center">
+	<img src="#" alt="Jacob Bernoulli">
+</div> 
+

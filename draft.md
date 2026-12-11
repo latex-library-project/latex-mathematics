@@ -31,3 +31,13 @@ Thực hành viết công thức toán học trên latex: https://texnique.xyz/
 
 Cấu trúc của soạn thảo latex (sẽ để vào lại dự án latex-draf lại sau)
 
+```tex
+\documentclass{...}
+
+\begin{document}
+...
+\end{document}
+```
+
+Bên trong môi trường `document` còn được gọi là **document body**. (? công dụng là gì) 
+Bên trong khai báo lớp tài liệu (`\documentclass`) và môi trường `document` , còn được gọi là **preamble** (? công dụng chính là gì)  
