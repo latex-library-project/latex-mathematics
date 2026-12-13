@@ -2,6 +2,37 @@
 
 là gì ? được biểu diễn thành kí hiệu như thế nào ? đọc như nào ?  khi nào ? 
 
+Chẳng hạn, khi viết công thức . . . , nếu như người dùng chỉ viết hàm $\cos$. $\sin$ thông thường như ở ví dụ sau đây
+
+```latex
+\[cos(2 \alpha) = cos^2(\alpha) - sin^2(\alpha)\]
+```
+
+thì người dùng có thể thấy, chúng sẽ bị in nghiêng khi xuất sang trang tài liệu. 
+
+Theo phản xạ nhanh, người dùng sẽ đặt các hàm đó vào trong lệnh `\text`
+
+```latex
+\[\text{cos}(2 \alpha) = \text{cos}^2(\alpha) - \text{sin}^2(\alpha)\]
+```
+
+. . . (kết quả từ ví dụ)
+
+Một cách khác để viết các hàm toán học như $\cos$, $\sin$  . . . như ở ví dụ trên một cách ngắn gọn hơn, người dùng chỉ cần thêm dấu `\` bên cạnh hàm đó: 
+
+```latex
+\[\cos(2 \alpha) = \cos^2(\alpha) - \sin^2(\alpha)\]
+```
+
+Với một số hàm toán học đã được LaTeX cung cấp . . ., nếu như người dùng sử dụng dấu `\` để viết cho một . . . khác thì chúng sẽ báo lỗi . . . (? gì)  
+
+```latex
+\[\nam\]
+```
+
+Người dùng có thể xem đầy đủ các kí hiệu được LaTeX cài đặt sẵn . . . (? LaTeX làm sao) tại [danh sách các kí hiệu toán học, chữ cái Hy Lạp](). 
+
+
 ## Bài học: 
 
 Các toán tử cơ bản: 

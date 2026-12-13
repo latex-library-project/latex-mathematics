@@ -66,9 +66,11 @@ Như vậy, định lý \ref{thm:0.2} chính là trường hợp tổng quát c�
 
 <img src="./lagrange-rolle.jpg" width="80%" alt="lagrange-rolle"> 
 
-Hai nhà toán học người Pháp Joseph-Louis Lagrange (bên trái) và Michel Rolle (bên phải)
-
 </div> 
+
+<center>
+Hai nhà toán học người Pháp Joseph-Louis Lagrange (bên trái) và Michel Rolle (bên phải)
+</center>
 
 --- 
 

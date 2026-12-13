@@ -49,7 +49,6 @@ Ví dụ về môi trường `proof` với việc chứng minh định lý về 
 ```
 
 ---
-
 ### Ý thứ hai: Q.E.D
 
 Khi hoàn thành xong phần chứng minh cho định lý, mệnh đề, bổ đề, ..vv.. nào đó trong toán học, chúng ta luôn luôn kết lại bằng câu "điều phải chứng minh".

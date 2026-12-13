@@ -4,9 +4,9 @@ Dự án mã nguồn mở về sưu tập các kí hiệu latex của một anh 
 
 Cách trình bày các kí hiệu, chữ cái toán học trên:
 
-|Kí hiệu|Cách đọc|LaTeX|Gói|Ghi chú|
-|:------|:-------|:----|:--|:------| 
-|$\pm$|Dấu cộng trừ (Plus–minus sign)[^1]|`\pm`|Không cần|Chỉ được sử dụng trong lệnh và môi trường toán học| 
+| Kí hiệu | Cách đọc                           | LaTeX | Gói       | Ghi chú                                            |     |
+| :------ | :--------------------------------- | :---- | :-------- | :------------------------------------------------- | --- |
+| $\pm$   | Dấu cộng trừ (Plus–minus sign)[^1] | `\pm` | Không cần | Chỉ được sử dụng trong lệnh và môi trường toán học |     |
 
 Có lẽ cách viết theo dạng bảng này không hợp với triết lý mà tôi muốn trình bày, vì chúng không có chỗ để tôi đưa ra ví dụ, trong ví dụ đó phải có đoạn mã chạy và kết quả hiển thị đoạn mã đó. 
 
@@ -28,6 +28,11 @@ Tổng kết lại thành bảng, ta cũng sẽ viết về kí hiệu $\mp$
 
 >[!NOTE]
 > Cách viết kí hiệu dấu $\mp$ chính là đảo lại thứ tự của cách viết kí hiệu viết dấu cộng trù $\pm$.
+
+Các vấn đề sưu tập: 
++ Kí hiệu toán hoc
++ Chữ cái toán học
++ Khai báo tiếng . .. (ví dụ tiếng Anh, Đức, Pháp, Ý ..vv..)
 
 ---
 

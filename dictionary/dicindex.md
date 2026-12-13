@@ -34,6 +34,12 @@ Nơi đây sẽ tập trung sưu tập, phân loại và trình bày về nhữn
 	<img src="./Diary/Theorem environments.jpg" alt="Theorem environments"> 
 </div>
 
+---
+
+### Vấn đề 3: Điểm giống và khác của hai từ "analysis" và "caculus" trong toán học. 
+
+
 --- 
 
-## Nguồn tham khảo
+## Nguồn tham khảo: 
+
