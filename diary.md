@@ -208,4 +208,21 @@ Các lớp mà mình quan tâm hiện tại (đa nhắc rất nhiều, tuy vậy
 + article (học cơ bản, homework, CV (để sau)). 
 + report (lectures, báo cáo)
 + beamer (thuyết trình)  
-+ exam (để tạo đề thi) 
++ exam (để tạo đề thi)  
+
+---
+
+# 2026-12-14: 
+
+## Vấn đề 1.14.12.26: 
+
+Các chủ đề toán học ngâm lâu dài: 
++ Đánh số phương trình (tham chiếu chéo phương trình)
++ Căn chỉnh phương trình
++ Viết phương trình dài (chung chủ đề với căn chỉnh phương trình)
++ Phông chữ toán học 
++ Định lý , định nghĩa, ..vv.. 
++ Tikz 
++ Macro 
++ Màu trong toán học 
++ Hàm và toán tử trong toán học 

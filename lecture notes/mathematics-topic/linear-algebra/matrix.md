@@ -1,6 +1,29 @@
 ## Bài học
 
-### Ma trận
+### Ý thứ . . . :  Giới thiệu
+
+Ma trận là . . . 
+
+Chúng được biểu diễn . . . (ngoặc vuông hoặc ngoặc tròn đều như nhau, tùy thuộc vào cách chúng ta sử dụng)
+
+### Ý thứ . . .  : Cách viết
+
+#### Ý thứ . . .  : Thủ công bằng môi trường matrix
+
+$$
+\left(\begin{matrix}
+	1 & 2 \\
+	3 & 4
+\end{matrix}\right)
+$$
+$$
+\begin{pmatrix}
+1 & 2 \\
+3 & 4 
+\end{pmatrix}
+$$
+
+#### Ý thứ . . . :   
 
 Khai báo package 
 
@@ -32,7 +55,6 @@ Ví dụ với một ma trận $2 \times 2$ cơ bản sau:
 \]
 \end{document}
 ```
-
 
 $$
 \begin{bmatrix}
@@ -175,7 +197,9 @@ $$
 \end{Vmatrix}
 $$
 
-Khi viết các phần tử bên trong ma trận là các số hữu tỉ, chẳng hạn như ở ví dụ sau: 
+
+
+Khi viết các phần tử bên trong ma trận có các số là phân số, chẳng hạn như ở ví dụ sau: 
 
 ```latex
 \documentclass{article}
@@ -198,6 +222,7 @@ $$
        0           & \frac{5}{6} & \frac{1}{6}
 \end{bmatrix}
 $$
+
 Người dùng có thể thấy, tử số của phân số phần tử $a_{21} = \dfrac{5}{6}$ là 5, bị dính với mẫu số của phân số phần tử $a_{12} = \dfrac{5}{6}$. Và điều này cũng xảy ra tương tự ở phần tử $a_{33} = \dfrac{2}{3}$ với phần tử $a_{23} = \dfrac{2}{3}$. 
 
 Để khắc phục được điều trên, người dùng chỉ cần viết dính liền, ngay sau dấu ngăn cách các hàng trong ma trận `\\` với dấu ngoặc vuông `[]`. 
@@ -237,7 +262,7 @@ Nếu như người dùng viết cách dấu `\\` và `[]`: (? viết chưa rõ 
 \begin{document}
 \[
 \begin{bmatrix}
-       \frac{5}{6} & \frac{1}{6} & 0           \\ [0.5em]
+       \frac{5}{6} & \frac{1}{6} & 0           \\[0.5em]
        \frac{5}{6} & 0           & \frac{1}{6} \\[0.5em]
        0           & \frac{5}{6} & \frac{1}{6}
 \end{bmatrix}
@@ -406,11 +431,11 @@ Ta viết gọn lại bằng ma trận bổ sung như sau:
 \begin{document}
 \[
 \left[
-\begin{array}{@{}ccc|c@{}}
-2 & 3 & 4 & 5 \\ 
-3 & 4 & 5 & 6 \\
-4 & 5 & 6 & 7 
-\end{array} 
+	\begin{array}{@{}ccc|c@{}}
+	2 & 3 & 4 & 5 \\ 
+	3 & 4 & 5 & 6 \\
+	4 & 5 & 6 & 7 
+	\end{array} 
 \right]
 \]
 \end{document}

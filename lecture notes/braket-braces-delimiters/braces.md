@@ -535,7 +535,7 @@ Quay trở lại với
 
 Tham khảo: https://gemini.google.com/app/4475fd095760fba9?hl=vi   
 
-### Ý thứ năm: Dang dở . . . 
+### Ý thứ năm: Sử dụng lệnh `\big` để căn chỉnh dấu ngoặc
 
 . . . 
 

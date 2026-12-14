@@ -1,6 +1,6 @@
 ## Bài học: 
 
-### Tích phân 
+### Ý thứ nhất: Inline math
 
 Kí hiệu tích phân: 
 
@@ -10,7 +10,7 @@ Kí hiệu tích phân:
 
 $\int$
 
-Cách viết tương tự như viết tổng. 
+Cách trình bày tương tự như bài học viết kí hiệu tổng. 
 
 **inline math** (sau thay bằng bài học mẹo tính tích phân của nhà vật lý học Richard Feynman)
 
@@ -20,11 +20,7 @@ Cách viết tương tự như viết tổng.
 
 $\int_a^b f(x) \mathrm{d}x = F(b) - F(a)$
 
-```latex
-\(\displaystyle\int_a^b f(x) \mathrm{d}x = F(b) - F(a)\)
-```
-
-$\displaystyle\int_a^b f(x) \mathrm{d}x = F(b) - F(a)$ 
+### Ý thứ hai: display math
 
 **display math** 
 
@@ -32,11 +28,12 @@ $$
 \int_a^b f(x) \mathrm{d}x = F(b) - F(a)
 $$
 
-Một cách khác để viết tích phân. (thật ra là rất quen thuộc)
+
+### Ý thứ . . . : Một cách khác để trình bày kí hiệu tích phân. 
 
 Trước tiên cần khai báo package `amsmath` và để thêm tùy chọn (options) là `intlimits`:
 
-```latex
+```tex
 \usepackage[intlimits]{amsmath}
 ```
 
@@ -66,7 +63,9 @@ $$
 \int\limits_a^b f(x) \mathrm{d}x = F(b) - F(a)
 $$
 
-Khai triển tích phân của một hàm số: 
+
+### Ý thứ . . .: Khai triển tích phân của một hàm số: 
+
 . . . 
 
 ```latex
@@ -79,7 +78,7 @@ $$
 
 . . .
 
-```latex
+```tex
 \[\int\limits_2^3 x^2 \mathrm{d}x = \left.\frac{x^3}{3}\right|^3_2 = \frac{3^3}{3} - \frac{2^3}{3} = \frac{19}{3}\]
 ```
 

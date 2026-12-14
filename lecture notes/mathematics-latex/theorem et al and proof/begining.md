@@ -4,7 +4,7 @@
 
 ---
 
-### Ý thứ nhất: Cách sử dụng cơ bản
+### Ý thứ . . . : Cách sử dụng cơ bản
 
 Để viết được tiên đề, định nghĩa, định lý ..vv.. trong soạn thảo LaTeX, trước tiên người dùng sẽ cần phải khai báo chúng vào lệnh 
 
@@ -50,13 +50,13 @@ Sau đó chỉ cần viết lại các từ đó ở phần `text` , chẳng h�
 
 \usepackage[utf8]{vietnam}
 
-\newtheorem{lemma}{Bổ đề}
+\newtheorem{theorem}{Định lý}
 
 \begin{document}
 
-\begin{lemma}
-    Cho P là một tập hợp sắp thứ tự riêng phần và giả sử mọi xích trong P đều có một chặn trên trong P. Khi đó P có một phần tử cực đại.
-\end{lemma}
+\begin{theorem}
+    Mỗi đa thức bậc dương trên trường các số phức, có ít nhất một nghiệm phức. Ta nói rằng, trường các số phức là một trường đóng đại số. 
+\end{theorem}
 
 \end{document}
 ```
@@ -65,6 +65,145 @@ Sau đó chỉ cần viết lại các từ đó ở phần `text` , chẳng h�
 > Người dùng nên đồng bộ việc trình bày tài liệu bằng ngôn ngữ nào, thì nên khởi tạo phần `text` ở lệnh `\newtheorem` theo đúng ngôn ngữ trình bày đó. 
 
 Khi viết "định lý" ở hai ví dụ trên, người viết đã đồng bộ theo đúng ngôn ngữ trình bày, giúp người học có thể hình dung được ghi chú ... (? đánh số thứ tự) ở trên.
+
+---
+
+### Ý thứ . . . : Viết tên trực tiếp tác giả định lý đó 
+
+#### Ý thứ . . . : Giới thiệu 
+
+Bên cạnh việc ghi định nghĩa 1, định lý 2, bổ đề 3, ..vv.. Trong một số tài liệu giới thiệu về định lý nào đó quan trọng , chúng ta sẽ thấy các tác giả bài viết ghi tên trực tiếp tác giả của bổ đề , định lý đó ..vv.. 
+
+(? . . . ảnh minh họa)
+
+#### Ý thứ . . . : Cách giải quyết
+
+Tương tự như việc khai báo định lý trên, ta cũng sẽ sử dụng lệnh `\newtheorem` để khai báo tên tác giả định lý. 
+
+Cụ thể, thay vì để bên trong `text` chỉ "Định lý", lúc này ta sẽ thêm tác giả ngay sau từ "Định lý". 
+
+Quay trở lại ví dụ . . . (? đánh số ví dụ) trên là 
+
+```tex
+\newtheorem{theorem}{Định lý}
+```
+
+Ta sẽ viết thêm ở phần `text` tên tác giả định lý ở ví dụ đó là "Định lý Alembert - Gauss", 
+
+```tex
+\newtheorem{theorem}{Định lý Alembert - Gauss}
+```
+
+được tìm ... đưa ra, . . . (? kèm theo lịch sử của định lý đó) 
+
+Viết lại đoạn mã trên ta được: 
+
+```tex
+\documentclass{article}
+
+\usepackage[utf8]{vietnam}
+
+\newtheorem{theorem}{Định lý Alembert - Gauss}
+
+\begin{document}
+
+\begin{theorem}
+    Mỗi đa thức bậc dương trên trường các số phức, có ít nhất một nghiệm phức. Ta nói rằng, trường các số phức là một trường đóng đại số. 
+\end{theorem}
+
+\end{document}
+```
+
+Tuy vậy, chỉ các bài viết mang thiên hướng . . . (như nào) thì nên sử dụng cách trên. Đối với việc người dùng viết nhiều hơn các định lý, thậm chí là bài viết có chia mục lục rõ ràng, thì điều này sẽ gây rắc rối nếu như có nhiều hơn khoảng . . . (? số lượng) các tác giả, ghi chú về định lý đó. Người viết sẽ trình bày rõ hơn về nguyên nhân và cách khắc phục ngay các phần tiếp theo của bài học đây.    
+
+---
+
+### Ý thứ . . . : Viết nhiều hơn một định lý 
+
+Ở ví dụ . . . trên ta chỉ viết một định lý như là một ví dụ mở đầu. Tất nhiên, trong các tài liệu học, bài báo, ..vv.. ta có thể viết nhiều hơn một hoặc hai định lý khác nhau một cách dễ dàng cũng từ việc ta đã khai báo chúng ở lệnh `\newtheorem` và vẫn có thể tiếp tục sử dụng môi trường từ lệnh khai báo đó. 
+
+```tex
+\documentclass{article}
+
+\usepackage[utf8]{vietnam}
+
+\newtheorem{theorem}{Định lý}
+
+\begin{document}
+
+\begin{theorem}
+	Nội dung định lý 1 . . . 
+\end{theorem}
+
+\begin{theorem}
+	Nội dung định lý 2 . . . 
+\end{theorem}
+
+\end{document}
+```
+
+
+Hệ thống sẽ tự động cập nhật theo thứ tự từ 1 (mặc định) đến số lượng định lý có trong phần soạn thảo latex. 
+
+Tuy vậy, khi ta viết chẳng hạn một định nghĩa mới 
+
+```tex
+\documentclass{article}
+
+\usepackage[utf8]{vietnam}
+
+\newtheorem{theorem}{Định lý}
+\newtheorem{definition}{Định nghĩa}
+
+\begin{document}
+
+\begin{theorem}
+	Nội dung định lý 1 . . . 
+\end{theorem}
+
+\begin{theorem}
+	Nội dung định lý 2 . . . 
+\end{theorem}
+
+\begin{definition}
+	Nội dung định nghĩa 1
+\end{definition}
+
+\end{document}
+```
+
+hoặc chèn vào giữa hai định lý kể trên 
+
+```tex
+\documentclass{article}
+
+\usepackage[utf8]{vietnam}
+
+\newtheorem{theorem}{Định lý}
+\newtheorem{definition}{Định nghĩa}
+
+\begin{document}
+
+\begin{theorem}
+	Nội dung định lý 1 . . . 
+\end{theorem}
+
+\begin{theorem}
+	Nội dung định lý 2 . . . 
+\end{theorem}
+
+\begin{definition}
+	Nội dung định nghĩa 1
+\end{definition}
+
+\end{document}
+```
+
+Khi biên dịch sang trang tài liệu, ta sẽ thấy rằng hệ thống không tự động cập nhật số thứ tự theo một cách tuyến tính 1,2,3 gồm cả định lý, định nghĩa trên. Mà thay vào đó, các số thứ tự lại đánh tuyến tính theo riêng lẻ tùy thuộc vào việc môi trường mà bạn sử dụng từ lệnh khai báo ở  `\newtheorem`. 
+
+(? Ảnh điều ta đang nghĩ, nhưng thực tế.)
+
+. . . 
 
 ---
 
@@ -187,10 +326,6 @@ Thống nhất lại phần nội dung học này, người viết khuyến khí
     Mỗi đa thức bậc dương trên trường các số phức, có ít nhất một nghiệm phức. Ta nói rằng, trường các số phức là một trường đóng đại số. 
 \end{theorem}
 ```
-
----
-
-
 
 ---
 
@@ -350,7 +485,7 @@ Viết ví dụ với việc viết danh sách có thứ tự vào trong định
 ---
 #### Môi trường căn chỉnh phương trình:  
 
-. . . 
+. . .  
 
 ---
 
