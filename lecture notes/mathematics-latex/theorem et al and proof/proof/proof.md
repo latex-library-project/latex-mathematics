@@ -2,7 +2,6 @@
 title: Bằng chứng (proof)
 description: Trình bày về cách viết phần chứng minh vào trong soạn thảo latex
 ---
-
 ## Bài học: 
 
 ### Ý thứ nhất: Khởi động
@@ -91,7 +90,7 @@ Các lệnh trên đều phải được đặt trước môi trường `proof` 
 
 . . .  nếu như người dùng muốn thay ô vuông trắng (mặc định) ở . . . thành ô vuông đen: 
 
-```latex
+```tex
 \documentclass{article}
 
 % Khai báo font tiếng Việt cho LaTeX

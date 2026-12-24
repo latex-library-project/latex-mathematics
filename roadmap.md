@@ -12,3 +12,6 @@ flowchart TD
   F --> H[Macros] 
 ```
 
+Bổ sung: Các chủ đề toán học ([mathematics-topic]()) (nằm sau tận bài học tiên đề, định nghĩa, định lý).
+
+Bên cạnh đó chủ đề toán học, cũng sẽ được áp dụng ở sau bài học Tikz, Marcros như là một hệ quả của cách viết latex về chúng. 

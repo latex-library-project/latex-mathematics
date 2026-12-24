@@ -2,12 +2,13 @@
 
 \+ Vector từ điểm A đến điểm B: $\overrightarrow{AB}$  
 
-```latex
+```tex
 \overrightarrow{AB}
 ```
 
 \+ Vector cơ sở $e$: $\vec a$
 
-```latex
+```tex
 $\vec a$
 ```
+

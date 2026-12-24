@@ -226,3 +226,13 @@ Các chủ đề toán học ngâm lâu dài:
 + Macro 
 + Màu trong toán học 
 + Hàm và toán tử trong toán học 
+
+# 2026-12-16:
+
+## Vấn đề 1.16.12.26: 
+
+Tham khảo bài viết về ma trận đây hợp để chuyển sang mã tex
+
++ https://profoundphysics.com/christoffel-symbols-a-complete-guide-with-examples/
++ https://nhigham.com/2021/03/23/what-is-a-companion-matrix/
+

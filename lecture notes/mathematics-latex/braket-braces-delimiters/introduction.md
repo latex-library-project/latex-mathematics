@@ -14,10 +14,10 @@ Dấu ngoặc rất phổ biến trong việc bao quát các biểu thức, toá
 |     $\Vert... \Vert$     | Dấu chuẩn (Toán học) / Dấu gạch đôi | Double vertical bars (or Norm)    | `\Vert...\Vert` hoặc `\|\| ...\|\|`                    |
 |   $\lfloor... \rfloor$   | Dấu hàm sàn / Ngoặc dưới            | Floor brackets                    | `\lfloor...\rfloor`                                    |
 |    $\lceil... \rceil$    | Dấu hàm trần / Ngoặc trên           | Ceiling brackets                  | `\lceil...\rceil`                                      |
-| $\ulcorner... \urcorner$ |                                     |                                   | `\ulcorner... \urcorner`                               |
-|   $/...\textbackslash$   |                                     |                                   | `/...\textbackslash`                                   |
+| $\ulcorner... \urcorner$ | . . .                               | . . .                             | `\ulcorner... \urcorner`                               |
+|   $/...\textbackslash$   | . . .                               | . . .                             | `/...\textbackslash`                                   |
 
-Để viết toán học ở chế độ `inline math` hoặc `display math` được bao quát bởi dấu ngoặc, người dùng chỉ cần đặt phần toán học đó vào bên trong cách viết các dấu ngoặc ở bảng trên một cách bình thường. 
+Để viết các biểu thức của phương trình toán học ở chế độ **inline math** hoặc **display math**, được bao quát bởi các dấu ngoặc trên. Người dùng chỉ cần đặt phần toán học đó, vào bên trong cách viết của dấu ngoặc đó ở bảng trên là hoàn thành. 
 
 Ví dụ về dấu ngoặc tròn với định lý Taylor[^1] . . . (? thay bằng một công thức toán học khác gọn hơn để minh họa ví dụ này)
 
@@ -46,10 +46,11 @@ Nhà toán học người Anh Brooks Taylor
 </div>
 
 VÍ dụ về dấu giá trị tuyệt đối với . . . (? viết ví dụ mới sau)
-
 . . .
 
 Bên cạnh đó, người dùng cần lưu tâm đến một số lưu ý quan trọng sau đây khi sử dụng dấu ngoặc trong LaTeX.  
+
+. . . (https://en.wikipedia.org/wiki/Eulerian_number double angle brakets)
 
 ---
 

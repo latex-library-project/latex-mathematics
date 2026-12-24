@@ -1,7 +1,6 @@
 ---
 title: Các dấu chấm dài trong LaTeX
 ---
-
 ## Bài học: 
 
 ### Ý thứ nhất: Dẫn nhập (lý thuyết)
