@@ -175,6 +175,8 @@ $$
 {}^{n} a = a^{a{^{\cdot^{\cdot^{\cdot^{a}}}}}}
 $$
 
+(Nếu viết biểu thức toán học khác trước cả biểu thức trên, thì chúng sẽ bị dính liền).
+
 Kí hiệu lũy thừa tầng của Knuth (còn được gọi là Knuth's up-arrow notation) có dạng: 
 
 $$

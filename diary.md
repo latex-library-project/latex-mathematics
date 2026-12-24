@@ -236,3 +236,10 @@ Tham khảo bài viết về ma trận đây hợp để chuyển sang mã tex
 + https://profoundphysics.com/christoffel-symbols-a-complete-guide-with-examples/
 + https://nhigham.com/2021/03/23/what-is-a-companion-matrix/
 
+# 2026-12-24: 
+
+## Vấn đề 1.24.12.26: 
+
+Không điều gì quan trọng hơn là học cách học, các chủ đề latex thật sự rất rộng, và bản thân các tài liệu trình bày thường cố gắng bao quát chúng, nhưng cũng chỉ có thể tóm gọn lại, mà không thật sự đi sâu vào các chi tiết của chúng. Còn với các tài liệu, . . . thì đôi khi sẽ rất khó với những người bắt đầu, gây ra sự cảm giác choáng ngợp ban đầu, vì bản thân người mới không biết nên phải bắt đầu từ đâu, với công cụ soạn thảo mới này. 
+
+Có một số cấu trúc rất quen thuộc dù bạn soạn thảo văn bản bằng phần mềm nào đi chăng nữa thì chúng vẫn sẽ xuất hiện. 
