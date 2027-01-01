@@ -1,0 +1,24 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{array}
+
+\begin{document}
+
+\[
+\renewcommand{\arraystretch}{1.5}
+\setlength{\arraycolsep}{3pt}
+\begin{array}{crrrrrl}
+  & 2x^4 & -3x^3 & -3x^2 & +6x & -2 & \multicolumn{1}{|l}{x^2-2} \\ \cline{7-7}
+\raisebox{1.7ex}{$-$}
+  & 2x^4 &       & -4x^2 &     &    & \multicolumn{1}{|l}{2x^2-3x+1} \\ \cline{2-6}
+  &      & -3x^3 & +x^2  & +6x & -2 & \\
+\raisebox{1.7ex}{$-$}
+  &      & -3x^3 &       & +6x &    & \\ \cline{2-6}
+  &      &       &   x^2 &     & -2 & \\
+\raisebox{1.7ex}{$-$}
+  &      &       &   x^2 &     & -2 & \\ \cline{2-6}
+  &      &       &       &     &  0 &
+\end{array}
+\]
+
+\end{document}
