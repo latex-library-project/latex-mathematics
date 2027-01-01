@@ -6,7 +6,7 @@ title: Một số phông chữ trong toán học
 
 Phông chữ toán học thông thường: 
 
-```latex
+```tex
 \[ABC \ abc \ 123\]
 ```
 
@@ -14,7 +14,7 @@ $$ABC \ abc \ 123$$
 
 Để các chữ cái toán học không bị in nghiêng như trên sử dụng lệnh `\mathrm`: 
 
-```latex
+```tex
 \[\mathrm{ABC} \ \mathrm{abc} \ 123\]
 ```
 
@@ -22,7 +22,7 @@ $$\mathrm{ABC} \ \mathrm{abc} \ 123$$
 
 Để các số được in nghiêng ta sử dụng lệnh `\mathit`: 
 
-```latex
+```tex
 \[\mathit{ABC} \ \mathit{abc} \ \mathit{123}\]
 ```
 
@@ -30,7 +30,7 @@ $$\mathit{ABC} \ \mathit{abc} \ \mathit{123}$$
 
 Để in đậm các cái toán học ta sử dụng lệnh `\mathbf`: 
 
-```latex
+```tex
 \[\mathbf{ABC} \ \mathbf{abc} \ \mathbf{123}\]
 ```
 
@@ -38,7 +38,7 @@ $$\mathbf{ABC} \ \mathbf{abc} \ \mathbf{123}$$
 
 Để . . . 
 
-```latex
+```tex
 \[\mathsf{ABC} \ \mathsf{abc} \ \mathsf{123}\]
 ```
 
@@ -46,7 +46,7 @@ $$\mathsf{ABC} \ \mathsf{abc} \ \mathsf{123}$$
 
 Để . . 
 
-```latex
+```tex
 \[\mathtt{ABC} \ \mathtt{abc} \ \mathtt{123}\]
 ```
 
@@ -54,7 +54,7 @@ $$\mathtt{ABC} \ \mathtt{abc} \ \mathtt{123}$$
 
 Để . . .
 
-```latex
+```tex
 \[\mathcal{ABCDEF}\]
 ```
 
@@ -62,9 +62,9 @@ $$
 \mathcal{ABCDEF}
 $$
 
-Để viết các tập số như tập tự nhiên $\mathbb{N}$, ..vv.. rước tiên ta cần phải khai báo package là `amssymb` hoặc `amsfonts`. Sau đó sử dụng lệnh `\mathbb`:  
+Để viết các tập số như tập tự nhiên $\mathbb{N}$, ..vv.. trước tiên ta cần phải khai báo package là `amssymb` hoặc `amsfonts`. Sau đó sử dụng lệnh `\mathbb`:  
 
-```latex
+```tex
 \[\mathbb{NPZQRC}\]
 ```
 
@@ -72,9 +72,15 @@ $$
 \mathbb{NPZQRC}
 $$
 
-Để viết các tập số như tập tự nhiên $\mathbb{N}$, ..vv.. rước tiên ta cần phải khai báo package là `amssymb` hoặc `amsfonts`. Sau đó sử dụng lệnh `\mathfrak`: 
+Ví dụ: 
 
-```latex
+$$
+\mathbb{R}^n . . .
+$$
+
+Để . . . Sau đó sử dụng lệnh `\mathfrak`: 
+
+```tex
 \[\mathfrak{ABC} \ \mathfrak{abc} \ \mathfrak{123}\]
 ```
 
@@ -82,7 +88,7 @@ $$\mathfrak{ABC} \ \mathfrak{abc} \ \mathfrak{123}$$
 
 Để . . ., trước tiên ta cần phải khai báo package là `mathrsfs`. Sau đó sử dụng lệnh `\mathscr`: 
 
-```latex
+```tex
 \[\mathscr{ABCDEF}\] 
 ```
 
@@ -94,4 +100,4 @@ $$
 
 ## Tài liệu tham khảo:
 
-Tham khảo từ: https://www.overleaf.com/learn/latex/Mathematical_fonts
+\[1]: https://www.overleaf.com/learn/latex/Mathematical_fonts
